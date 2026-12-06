@@ -1,0 +1,6 @@
+{
+  "name": "CELESTIAL CUISINE",
+  "description": "Luxury fine-dining restaurant and artisan café with online ordering, table reservations, order tracking, and executive kitchen administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

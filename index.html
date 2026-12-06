@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CELESTIAL CUISINE — An Elevated Culinary Journey</title>
+    <meta name="description" content="CELESTIAL CUISINE — Luxury fine-dining restaurant and artisan café. Explore our seasonal tasting menu, order gourmet dishes online, reserve a table, and track your order live." />
+    <meta property="og:title" content="CELESTIAL CUISINE — An Elevated Culinary Journey" />
+    <meta property="og:description" content="Luxury fine-dining restaurant and artisan café. Online ordering, table reservations, and bespoke culinary craftsmanship." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "CELESTIAL CUISINE",
+        "servesCuisine": ["Contemporary Fine Dining", "Artisanal Café", "Modern European"],
+        "priceRange": "₹₹₹₹",
+        "acceptsReservations": "True"
+      }
+    </script>
+  </head>
+  <body class="bg-[#0B0B0D] text-[#F5F2EB] antialiased selection:bg-[#D4AF37]/30 selection:text-[#F5F2EB]">
+    <div id="root"></div>
+    <script>
+      (function () {
+        try {
+          var redirect = window.sessionStorage.getItem('celestial_spa_redirect');
+          if (redirect) {
+            window.sessionStorage.removeItem('celestial_spa_redirect');
+            window.history.replaceState(null, '', redirect);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

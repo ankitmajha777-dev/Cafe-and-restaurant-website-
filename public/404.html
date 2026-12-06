@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CELESTIAL CUISINE</title>
+    <script>
+      (function () {
+        var l = window.location;
+        var fullPath = l.pathname + l.search + l.hash;
+        try {
+          window.sessionStorage.setItem('celestial_spa_redirect', fullPath);
+        } catch (e) {}
+        var isGithubPages = l.hostname.endsWith('.github.io');
+        var segments = l.pathname.split('/').filter(Boolean);
+        var base = isGithubPages && segments.length > 0 ? '/' + segments[0] + '/' : '/';
+        l.replace(l.protocol + '//' + l.host + base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
